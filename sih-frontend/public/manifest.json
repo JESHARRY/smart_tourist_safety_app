@@ -1,0 +1,11 @@
+{
+  "name": "SIH Tourist App",
+  "short_name": "SIH",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ef4444",
+  "icons": []
+}
+
+
